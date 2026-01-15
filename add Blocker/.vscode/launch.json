@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run Ad Blocker (Admin Required)",
+            "request": "launch",
+            "mainClass": "App",
+            "console": "integratedTerminal",
+            "vmArgs": "--module-path \"C:\\Program Files\\Java\\javafx-sdk-21.0.9\\lib\" --add-modules javafx.controls"
+        }
+    ]
+}

@@ -1,0 +1,52 @@
+# OS/Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Java/General
+*.class
+*.log
+*.hprof
+
+# Root-level builds and metadata
+build/
+.gradle/
+*.iml
+.idea/
+.settings/
+.classpath
+.project
+
+# Android project ignores
+AdBlockerAndroid/.gradle/
+AdBlockerAndroid/local.properties
+AdBlockerAndroid/.idea/
+AdBlockerAndroid/build/
+AdBlockerAndroid/.cxx/
+AdBlockerAndroid/captures/
+AdBlockerAndroid/*.hprof
+AdBlockerAndroid/*.jks
+AdBlockerAndroid/*.keystore
+AdBlockerAndroid/.externalNativeBuild/
+AdBlockerAndroid/app/build/
+AdBlockerAndroid/**/build/
+AdBlockerAndroid/**/.cxx/
+
+# Java desktop project ignores
+add Blocker/bin/
+add Blocker/out/
+add Blocker/*.class
+add Blocker/*.log
+add Blocker/users.secure
+add Blocker/java_pid*.hprof
+add Blocker/.settings/
+add Blocker/.classpath
+add Blocker/.project
+
+# Misc
+*.apk
+*.ipa
+*.zip
+*.tar
+*.tar.gz
